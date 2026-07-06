@@ -27,7 +27,7 @@ ignore_errors = true
 
 [build-system]
 requires = [
-  "setuptools >= 40.9.0",
+  "setuptools >= 83.0.0",
   "wheel",
 ]
 build-backend = "setuptools.build_meta"
